@@ -1,0 +1,367 @@
+/* GLOBAL CSS */
+/* Things that applies across the entire application */
+
+body{
+
+    background-color: #f7f9fc;    /* soft light background*/
+    color: #333;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Reusable container layout */
+.parent {
+
+    display: flex;
+    width: 100%;
+    height: 100vh;
+
+}
+
+/* Main Content area */
+.main {
+
+    flex: 1;
+    padding: 2rem;
+    overflow-y: auto;
+}
+
+/* Headings default style */
+
+h1,h2,h3 {
+
+    font-weight: bold;
+}
+
+a {
+
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ==== SIDEBAR STYLES ==== */
+
+.sidebar {
+  width: 230px;
+  background-color: #ffffff;
+  height: 100vh;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #e5e7eb;
+}
+
+/* App title */
+.sidebar-header {
+  margin-bottom: 2rem;
+}
+
+.app-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* User box */
+.user-box {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.user-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.user-email {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+/* Menu list */
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.menu-item {
+  padding: 0.6rem;
+  border-radius: 6px;
+  color: #374151;
+  font-size: 0.9rem;
+}
+
+.menu-item.active {
+  background: #e5f0ff;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* Logout button at bottom */
+.logout-btn {
+  margin-top: auto;      /* pushes it to the bottom */
+  padding: 0.6rem;
+  border: none;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+
+/* ==== DASHBOARD LAYOUT ==== */
+
+.main {
+  flex: 1;
+  padding: 2rem 2.5rem;
+}
+
+/* Big wrapper for the dashboard content */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Greeting at the top */
+.dashboard-header h1 {
+  font-size: 1.4rem;
+  margin-bottom: 0.3rem;
+}
+
+.dashboard-header p {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Top statistic cards row */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+/* Individual stat card */
+.stat-card {
+  background: #ffffff;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-bottom: 0.4rem;
+}
+
+.stat-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.stat-sub {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+
+/* ==== DASHBOARD BOTTOM LAYOUT ==== */
+
+/* Two-column layout: Recent Tasks (big) + Quick Actions (small) */
+.dashboard-bottom {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* left column bigger */
+  gap: 1.5rem;
+}
+
+/* Panel base style (card-like) */
+.panel {
+  background: #ffffff;
+  border-radius: 0.75rem;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-header h2 {
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+/* Empty state in Recent Tasks */
+.recent-body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-state {
+  text-align: center;
+}
+
+.empty-icon {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 0.5rem;
+  border-radius: 999px;
+  border: 2px solid #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.empty-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.empty-sub {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+/* Quick actions list */
+.quick-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+/* Each quick action button */
+.quick-item {
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  border-radius: 0.6rem;
+  padding: 0.7rem 0.8rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.quick-item.primary {
+  background: #eef2ff;
+  border-color: #c7d2fe;
+}
+
+.quick-title {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.quick-sub {
+  display: block;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+
+/* ==== BOTTOM SECTION (Recent Tasks + Quick Actions) ==== */
+
+.dashboard-bottom {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+}
+
+/* Shared card style */
+.card-box {
+  background: #ffffff;
+  border-radius: 0.75rem;
+  padding: 1.2rem 1rem;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+/* Recent Tasks */
+.recent-tasks h2 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.recent-content {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.no-tasks-icon {
+  width: 50px;
+  height: 50px;
+  background: #e8f1ff;
+  color: #2563eb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.6rem;
+  font-size: 1.2rem;
+}
+
+.no-task-text {
+  font-weight: 600;
+}
+
+.small-text {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-top: 0.3rem;
+}
+
+/* Quick Actions */
+.quick-actions h2 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.action-btn {
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+/* Action button colors */
+.create-task {
+  background: #e8f3fe;
+  color: #2563eb;
+}
+
+.track-expense {
+  background: #e8fdf5;
+  color: #047857;
+}
+
+.write-note {
+  background: #f8f3ff;
+  color: #6d28d9;
+}
+
+
+.task-list {
+  margin-top: 1rem;
+}

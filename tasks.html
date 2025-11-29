@@ -1,0 +1,146 @@
+<head>
+  <meta charset="UTF-8">
+  <title>TaskMaster – Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Connect CSS files -->
+  <link rel="stylesheet" href="./Assets/reset.css">
+  <link rel="stylesheet" href="./Assets/global.css">
+</head>
+
+<body>
+    
+
+   <div class="parent">
+
+  <!-- Sidebar area (we will replace this later) -->
+  <div class="parent">
+
+  <!-- REAL SIDEBAR -->
+  <aside class="sidebar">
+
+    <!-- App name -->
+    <div class="sidebar-header">
+      <h2 class="app-title">TaskMaster</h2>
+    </div>
+
+    <!-- User info -->
+    <div class="user-box">
+      <div class="user-avatar">OB</div>
+      <div class="user-text">
+        <p class="user-name">Oladipupo Blessing</p>
+        <p class="user-email">adeolab223@gmail.com</p>
+      </div>
+    </div>
+
+    <!-- Menu -->
+   <nav class="sidebar-menu">
+  <a href="index.html" class="menu-item">Dashboard</a>
+  <a href="tasks.html" class="menu-item active">Tasks</a>
+  <a href="community.html" class="menu-item">Community</a>
+  <a href="expenses.html" class="menu-item">Expenses</a>
+  <a href="notes.html" class="menu-item">Notes</a>
+  <a href="settings.html" class="menu-item">Settings</a>
+</nav>
+
+
+
+    <!-- Logout button -->
+    <button class="logout-btn">Logout</button>
+
+  </aside>
+
+  <!-- Main dashboard area -->
+  <main class="main">
+  <section class="dashboard">
+
+    <!-- TOP GREETING -->
+   <header class="dashboard-header">
+  <h1>Task Management</h1>
+  <p>Manage and track your tasks in one place.</p>
+</header>
+
+
+  
+    <section class="dashboard-cards">
+    <section class="task-list">
+  <div class="card-box">
+    <h2>My Tasks</h2>
+    <p class="small-text">No tasks yet. Click “Create New Task” to get started.</p>
+  </div>
+</section>
+
+
+        <div class="recent-body">
+          <div class="empty-state">
+            <div class="empty-icon">✓</div>
+            <p class="empty-title">No tasks yet</p>
+            <p class="empty-sub">Click “Create New Task” to create your first task.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Quick Actions -->
+      <div class="panel quick-actions">
+        <div class="panel-header">
+          <h2>Quick Actions</h2>
+        </div>
+
+        <div class="quick-list">
+          <button class="quick-item primary">
+            <span class="quick-title">Create New Task</span>
+            <span class="quick-sub">Add a task to your list</span>
+          </button>
+
+          <button class="quick-item">
+            <span class="quick-title">Track Expense</span>
+            <span class="quick-sub">Record a new expense</span>
+          </button>
+
+          <button class="quick-item">
+            <span class="quick-title">Write Note</span>
+            <span class="quick-sub">Capture your thoughts</span>
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+    </section>
+
+  </section>
+
+  <!-- BOTTOM SECTION -->
+<section class="dashboard-bottom">
+
+  <!-- Recent Tasks -->
+  <div class="recent-tasks card-box">
+    <h2>Recent Tasks</h2>
+
+    <div class="recent-content">
+      <div class="no-tasks-icon">✔</div>
+      <p class="no-task-text">No tasks yet</p>
+      <p class="small-text">Click “Create New Task” to create your first task</p>
+    </div>
+
+  </div>
+
+  <!-- Quick Actions -->
+  <div class="quick-actions card-box">
+    <h2>Quick Actions</h2>
+
+    <button class="action-btn create-task">Create New Task</button>
+    <button class="action-btn track-expense">Track Expense</button>
+    <button class="action-btn write-note">Write Note</button>
+  </div>
+
+</section>
+
+</main>
+
+
+</div>
+
+
+</body>
+</html>

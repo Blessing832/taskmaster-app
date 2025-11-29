@@ -1,0 +1,80 @@
+/* SIDEBAR STYLING */
+
+.sidebar-container {
+  width: 230px;
+  background-color: #ffffff;
+  height: 100vh;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #e5e7eb;
+}
+
+/* App name */
+.app-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+/* User box */
+.user-box {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.user-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.user-email {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+/* Menu items */
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.menu-item {
+  padding: 0.6rem;
+  border-radius: 6px;
+  color: #374151;
+  font-size: 0.9rem;
+}
+
+.menu-item.active {
+  background: #e5f0ff;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* Logout button */
+.logout-btn {
+  margin-top: auto;
+  padding: 0.6rem;
+  border: none;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
